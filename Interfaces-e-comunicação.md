@@ -1,6 +1,6 @@
 ## Interfaces e comunicação
 Documentação das Interfaces
-## Gráficas (GUI)
+Gráficas (GUI)
 -Aplicativos para Android ou IOS (desenhos de telas e esquemas de navegação - moockup)
 Rede e hardware
 -Descrição de placas e protocolos utilizados (GPRS, WiFi, LoRA etc).
